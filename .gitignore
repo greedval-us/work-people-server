@@ -182,3 +182,7 @@ dist
 .yarn/build-state.yml
 .yarn/install-state.gz
 .pnp.*
+
+# Shared project instructions and local Codex state
+!/AGENTS.md
+/.codex-rules/
